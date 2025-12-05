@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+* {
+  font-family: "Quicksand", sans-serif !important;
+}
+
+
+p {
+  font-family: "Quicksand";
+}
