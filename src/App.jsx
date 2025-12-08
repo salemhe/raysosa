@@ -1,6 +1,6 @@
 import Hero from "./components/Hero";
 import Product from "./components/Product";
-import WhyUs from "./components/WhyUs";
+import AboutUs from "./components/AboutUs";
 import CTA from "./components/CTA";
 import Footer from "./components/Footer";
 import WhyPartner from "./components/Partner";
@@ -9,10 +9,6 @@ import GallerySection from "./components/Gallary";
 export default function App() {
   return (
     <div className="bg-white text-gray-900 font-sans overflow-x-hidden">
-
-      {/* Navigation */}
-      {/* <Navbar /> */}
-
       {/* Hero Section */}
       <section id="hero">
         <Hero />
@@ -20,7 +16,7 @@ export default function App() {
 
       {/* Why Us */}
       <section id="why-us">
-        <WhyUs />
+        <AboutUs />
       </section>
 
       {/* Products */}
@@ -32,19 +28,17 @@ export default function App() {
         <WhyPartner />
       </section>
 
-      <section>
+      <section id="gallary">
         <GallerySection />
       </section>
 
-      
-
       {/* Call To Action */}
-      <section id="contact">
+      <section id="cta">
         <CTA />
       </section>
 
       {/* Footer */}
-      <section>
+      <section id="contact">
         <Footer />
       </section>
     </div>

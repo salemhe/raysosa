@@ -1,5 +1,4 @@
-// import { motion } from "framer-motion";
-// import { Info, Target, BookOpen } from "lucide-react"; 
+// import { motion } from "framer-motion";import { Info, Target, BookOpen, EyeClosedIcon, Eye } from "lucide-react"; 
 // import aboutImage from "../assets/images/story.jpg";
 
 // export default function AboutSection() {
@@ -8,7 +7,13 @@
 //       title: "About Us",
 //       icon: <Info size={20} />,
 //       content:
-//         "Every item a guest touches — a bar of soap, a toothbrush, a pair of slippers — contributes to the overall experience. Raysosa Resources Limited was founded to partner with hotels by supplying thoughtfully designed amenities that are stylish, consistent, and memorable. We're not just suppliers — we're experience enablers.",
+//         "Raysosa Resources Limited is a forward-thinking hospitality supply company based in Lagos, Nigeria. Registered under RC 1044055, our mission is to provide premium, reliable, and customizable hotel amenities that enhance the guest experience and strengthen our clients’ brand identity. We supply hotels, guest houses, serviced apartments, lounges, and corporate facilities with a wide range of essential items — from toiletries to in-room accessories, kitchen tools, and household supplies.",
+//     },
+//     {
+//       title: "Our Vision",
+//       icon: <Eye size={20} />,
+//       content:
+//         "To redefine amenity supply through outstanding service, sustainable practices, and unwavering quality.",
 //     },
 //     {
 //       title: "Our Mission",
@@ -20,7 +25,7 @@
 //       title: "Our Story",
 //       icon: <BookOpen size={22} />,
 //       content:
-//         "Every Guest Touchpoint Matters. Raysosa Resources Limited was founded on the belief that hospitality is a story told through details. Every item a guest touches contributes to the overall experience.",
+//         "Raysosa Resources Limited was founded on a simple belief: hospitality is a story told through details. Every item a guest touches — a bar of soap, a toothbrush, a pair of slippers — contributes to the overall experience. We saw an opportunity to partner with hotels by supplying thoughtfully designed amenities that are stylish, consistent, and memorable. We are not just suppliers — we are experience enablers, committed to helping hotels communicate excellence through the little things. Our startup background is our advantage: we are flexible, responsive, and actively engaged in every client relationship.",
 //     },
 //   ];
 
@@ -35,7 +40,7 @@
 //   };
 
 //   const imageVariants = {
-//     hidden: { opacity: 0, scale: 0.92 },
+//     hidden: { opacity: 0, scale: 0.94 },
 //     show: { opacity: 1, scale: 1, transition: { duration: 0.8, delay: 0.2 } }
 //   };
 
@@ -53,7 +58,7 @@
 //     <section id="about" className="relative w-full bg-white py-24">
 //       <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row gap-16">
         
-//         {/* Left side */}
+//         {/* LEFT SIDE */}
 //         <motion.div
 //           className="md:w-1/2 flex flex-col gap-8 md:sticky md:top-24"
 //           initial="hidden"
@@ -62,26 +67,26 @@
 //           variants={containerVariants}
 //         >
 //           <motion.h1
-//             className="text-3xl md:text-4xl font-bold relative inline-block mb-4 text-gray-900"
+//             className="text-3xl md:text-4xl font-bold relative inline-block mb-4 text-black"
 //             variants={headingVariants}
 //           >
 //             Hospitality is a Story Told Through Details
-//             <span className="absolute left-0 -bottom-2 w-24 h-1 bg-gradient-to-r from-blue-900 to-blue-700 rounded-full"></span>
+//             <span className="absolute left-0 -bottom-2 w-24 h-1 bg-black rounded-full"></span>
 //           </motion.h1>
 
 //           <motion.div
-//             className="rounded-xl overflow-hidden shadow-[0_8px_30px_rgba(0,0,0,0.12)]"
+//             className="rounded-xl overflow-hidden shadow-[0_15px_50px_rgba(0,0,0,0.25)]"
 //             variants={imageVariants}
 //           >
 //             <img
 //               src={aboutImage}
 //               alt="About Raysosa"
-//               className="h-[480px] w-full object-cover brightness-[0.95]"
+//               className="h-[480px] sm:h-[700px] w-full object-cover brightness-[0.95]"
 //             />
 //           </motion.div>
 //         </motion.div>
 
-//         {/* Right side */}
+//         {/* RIGHT SIDE */}
 //         <motion.div
 //           className="md:w-1/2 flex flex-col gap-14 relative"
 //           initial="hidden"
@@ -90,7 +95,7 @@
 //           variants={containerVariants}
 //         >
 //           {/* Vertical line */}
-//           <div className="absolute left-8 top-0 w-[3px] h-full bg-gradient-to-b from-blue-900 to-blue-700 rounded-full"></div>
+//           <div className="absolute left-8 top-0 w-[2px] h-full bg-black/80"></div>
 
 //           {sections.map((section) => (
 //             <motion.div
@@ -98,19 +103,22 @@
 //               className="flex items-start gap-6 relative z-10"
 //               variants={itemVariants}
 //             >
-//               {/* Icon */}
+//               {/* ICON */}
 //               <motion.div
-//                 className="flex-shrink-0 p-4 rounded-full bg-white shadow-md 
-//                 text-blue-900 ring-2 ring-blue-800/40"
+//                 className="flex-shrink-0 p-4 rounded-full bg-black text-white shadow-lg ring-1 ring-black/30"
 //                 variants={iconVariants}
 //               >
 //                 {section.icon}
 //               </motion.div>
 
-//               {/* Pure text */}
+//               {/* TEXT */}
 //               <div>
-//                 <h3 className="text-2xl font-semibold mb-2 text-gray-900">{section.title}</h3>
-//                 <p className="text-gray-700 leading-relaxed">{section.content}</p>
+//                 <h3 className="text-2xl font-semibold mb-2 text-black">
+//                   {section.title}
+//                 </h3>
+//                 <p className="text-gray-700 leading-relaxed">
+//                   {section.content}
+//                 </p>
 //               </div>
 //             </motion.div>
 //           ))}
@@ -122,9 +130,8 @@
 
 
 
-
 import { motion } from "framer-motion";
-import { Info, Target, BookOpen } from "lucide-react"; 
+import { Info, Target, BookOpen, Eye } from "lucide-react"; 
 import aboutImage from "../assets/images/story.jpg";
 
 export default function AboutSection() {
@@ -133,7 +140,13 @@ export default function AboutSection() {
       title: "About Us",
       icon: <Info size={20} />,
       content:
-        "Every item a guest touches — a bar of soap, a toothbrush, a pair of slippers — contributes to the overall experience. Raysosa Resources Limited was founded to partner with hotels by supplying thoughtfully designed amenities that are stylish, consistent, and memorable. We're not just suppliers — we're experience enablers.",
+        "Raysosa Resources Limited is a forward-thinking hospitality supply company based in Lagos, Nigeria. Registered under RC 1044055, our mission is to provide premium, reliable, and customizable hotel amenities that enhance the guest experience and strengthen our clients’ brand identity. We supply hotels, guest houses, serviced apartments, lounges, and corporate facilities with a wide range of essential items — from toiletries to in-room accessories, kitchen tools, and household supplies.",
+    },
+    {
+      title: "Our Vision",
+      icon: <Eye size={20} />,
+      content:
+        "To redefine amenity supply through outstanding service, sustainable practices, and unwavering quality.",
     },
     {
       title: "Our Mission",
@@ -145,7 +158,7 @@ export default function AboutSection() {
       title: "Our Story",
       icon: <BookOpen size={22} />,
       content:
-        "Every Guest Touchpoint Matters. Raysosa Resources Limited was founded on the belief that hospitality is a story told through details. Every item a guest touches contributes to the overall experience.",
+        "Raysosa Resources Limited was founded on a simple belief: hospitality is a story told through details. Every item a guest touches — a bar of soap, a toothbrush, a pair of slippers — contributes to the overall experience. We saw an opportunity to partner with hotels by supplying thoughtfully designed amenities that are stylish, consistent, and memorable. We are not just suppliers — we are experience enablers, committed to helping hotels communicate excellence through the little things. Our startup background is our advantage: we are flexible, responsive, and actively engaged in every client relationship.",
     },
   ];
 
@@ -187,21 +200,21 @@ export default function AboutSection() {
           variants={containerVariants}
         >
           <motion.h1
-            className="text-3xl md:text-4xl font-bold relative inline-block mb-4 text-black"
+            className="text-3xl md:text-4xl font-bold relative inline-block mb-4 text-[#0a1a3c]"
             variants={headingVariants}
           >
             Hospitality is a Story Told Through Details
-            <span className="absolute left-0 -bottom-2 w-24 h-1 bg-black rounded-full"></span>
+            <span className="absolute left-0 -bottom-2 w-24 h-1 bg-[#d4af37] rounded-full"></span>
           </motion.h1>
 
           <motion.div
-            className="rounded-xl overflow-hidden shadow-[0_15px_50px_rgba(0,0,0,0.25)]"
+            className="rounded-xl overflow-hidden shadow-[0_15px_50px_rgba(0,0,0,0.15)]"
             variants={imageVariants}
           >
             <img
               src={aboutImage}
               alt="About Raysosa"
-              className="h-[480px] w-full object-cover brightness-[0.95]"
+              className="h-[480px] sm:h-[700px] w-full object-cover brightness-[0.97]"
             />
           </motion.div>
         </motion.div>
@@ -214,8 +227,8 @@ export default function AboutSection() {
           viewport={{ once: true, amount: 0.3 }}
           variants={containerVariants}
         >
-          {/* Vertical line */}
-          <div className="absolute left-8 top-0 w-[2px] h-full bg-black/80"></div>
+          {/* Blue vertical line */}
+          <div className="absolute left-8 top-0 w-[2px] h-full bg-[#0a1a3c]/90"></div>
 
           {sections.map((section) => (
             <motion.div
@@ -225,7 +238,7 @@ export default function AboutSection() {
             >
               {/* ICON */}
               <motion.div
-                className="flex-shrink-0 p-4 rounded-full bg-black text-white shadow-lg ring-1 ring-black/30"
+                className="flex-shrink-0 p-4 rounded-full bg-[#0a1a3c] text-[#d4af37] shadow-lg ring-1 ring-[#0a1a3c]/40"
                 variants={iconVariants}
               >
                 {section.icon}
@@ -233,7 +246,7 @@ export default function AboutSection() {
 
               {/* TEXT */}
               <div>
-                <h3 className="text-2xl font-semibold mb-2 text-black">
+                <h3 className="text-2xl font-semibold mb-2 text-[#0a1a3c]">
                   {section.title}
                 </h3>
                 <p className="text-gray-700 leading-relaxed">
