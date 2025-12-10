@@ -177,7 +177,7 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react"; 
 import { motion } from "framer-motion";
-import logo from "../assets/images/logo.png";
+import logo from "/public/logo.png";
 import heroVideo from "../assets/images/home.mp4";
 
 export default function HeroNav() {
