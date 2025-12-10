@@ -316,7 +316,7 @@ export default function FounderContact() {
                 {[
                   { icon: HiOutlineMail, label: "Email", value: "raysosa2606@gmail.com", href: "mailto:raysosa2606@gmail.com"},
                   { icon: HiOutlinePhone, label: "Phone", value: "0703 318 0555 || 0803 721 7555", href: "tel:+2347033180555"},
-                  { icon: HiOutlineGlobe, label: "Website", value: "https://raysosa.com", href: "https://raysosa.vercel.app"},
+                  { icon: HiOutlineGlobe, label: "Website", value: "https://bit.ly/Raysosa", href: "https://raysosa.vercel.app"},
                   { icon: HiOutlineLocationMarker, label: "Address", value: "13A Niger Street, Parkview Estate, Ikoyi, Lagos State"},
                 ].map((contact, i) => (
                   <div key={i} className="flex items-start gap-4">
